@@ -30,9 +30,9 @@ Existem várias ferramentas disponíveis para auxiliar equipes Scrum na gestão 
 O Scrum é conhecido por sua flexibilidade e abordagem iterativa e incremental para o desenvolvimento de produtos. Ele promove a colaboração entre as equipes, o foco na entrega de valor ao cliente e a melhoria contínua. No entanto, é importante lembrar que o Scrum não é uma solução única para todos os tipos de projetos e pode exigir adaptações para atender às necessidades específicas de cada equipe e organização.
 
 ## Links Complementares
-[O Guia do Scrum - Scrum Guides](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Portuguese-European.pdf)
-[Scrum: o que é, como funciona e como começar | Atlassian](https://www.atlassian.com/br/agile/scrum)
-[O Guia do Scrum - Scrum Guides](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf)
-[Scrum – O que é, suas etapas e como funciona na prática](https://www.dinamize.com.br/blog/scrum/)
-[Scrum de Scrums | Atlassian](https://www.atlassian.com/br/agile/scrum/scrum-of-scrums)
-[Como começar com o Scrum | Scrum.org](https://www.scrum.org/resources/blog/como-comecar-com-o-scrum)
+- [O Guia do Scrum - Scrum Guides](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Portuguese-European.pdf)
+- [Scrum: o que é, como funciona e como começar | Atlassian](https://www.atlassian.com/br/agile/scrum)
+- [O Guia do Scrum - Scrum Guides](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf)
+- [Scrum – O que é, suas etapas e como funciona na prática](https://www.dinamize.com.br/blog/scrum/)
+- [Scrum de Scrums | Atlassian](https://www.atlassian.com/br/agile/scrum/scrum-of-scrums)
+- [Como começar com o Scrum | Scrum.org](https://www.scrum.org/resources/blog/como-comecar-com-o-scrum)
