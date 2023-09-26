@@ -3,3 +3,4 @@
   - [Parser](https://github.com/unb-mds/2023-2-Squad03/wiki/Parser)
   - [Raspador](https://github.com/unb-mds/2023-2-Squad03/wiki/Raspador-CPF-e-nomes-do-pdf-do-diário-oficial)
   - [Personas](https://github.com/unb-mds/2023-2-Squad03/wiki/Pesonas)
+  - [Stakeholders](https://github.com/unb-mds/2023-2-Squad03/wiki/Stakeholders)
