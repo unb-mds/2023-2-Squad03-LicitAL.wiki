@@ -2,11 +2,11 @@
 Nossa aplicação usará o PostgreSQL para armazenar metadados sobre os diários oficiais, bem como os próprios arquivos PDF e TXT. Abaixo está a estrutura do banco de dados:
 
 ### Tabela diarios_oficiais
- - id (Chave primária): Identificador único para cada diário oficial.
- - municipio: Nome do município associado ao diário oficial.
- - data: Data do diário oficial.
- - arquivo_pdf (tipo BYTEA): Armazena o conteúdo do PDF.
- - arquivo_txt (tipo TEXT): Armazena o conteúdo do TXT gerado a partir do PDF.
+ - 'id' (Chave primária): Identificador único para cada diário oficial.
+ - 'municipio': Nome do município associado ao diário oficial.
+ - 'data': Data do diário oficial.
+ - 'arquivo_pdf' (tipo BYTEA): Armazena o conteúdo do PDF.
+ - 'arquivo_txt' (tipo TEXT): Armazena o conteúdo do TXT gerado a partir do PDF.
 
 ## Fluxo de Dados
 1. O bot Python realiza o web scraping do site http://www.diariomunicipal.com.br/ama/ para obter os diários oficiais em formato PDF.
