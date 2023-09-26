@@ -8,4 +8,4 @@
   - [Stakeholders](https://github.com/unb-mds/2023-2-Squad03/wiki/Stakeholders)
 
 ## Arquitetura
- - [Stakeholders](https://github.com/unb-mds/2023-2-Squad03/wiki/Banco de Dados)
+ - [Banco de Dados](https://github.com/unb-mds/2023-2-Squad03/wiki/Defini%C3%A7%C3%A3o-do-Banco-de-Dados)
