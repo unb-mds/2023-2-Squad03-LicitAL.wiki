@@ -13,3 +13,7 @@
 
 ## Anexos
 - [Documentos](https://github.com/unb-mds/2023-2-Squad03/wiki/Anexos)
+
+## Protótipo
+- [Protótipo de baixa fidelidade](https://github.com/unb-mds/2023-2-Squad03/wiki/Prot%C3%B3tipo-de-Baixa-Fidelidade)
+
