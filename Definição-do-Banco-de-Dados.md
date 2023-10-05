@@ -14,3 +14,6 @@ Nossa aplicação usará o PostgreSQL para armazenar metadados sobre os diários
 4. Os arquivos TXT são separados em arquivos individuais para cada município com base no nome do município.
 5. Os metadados (nome do município, data etc.) são associados a cada arquivo TXT correspondente na tabela diarios_oficiais.
 
+## Manipulação do Banco de Dados Temporária
+- O diretório que contém o notebook compartilhado que faz a manipulação dos arquivos está nesse [repositório](https://github.com/unb-mds/2023-2-Squad03/blob/main/BOTS/database.ipynb).
+
